@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: code-sentinel
+Version: 1.0.0
+Summary: AI驱动的代码质量哨兵 — 自动检测、修复和验证技术债
+License: MIT
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+
+# Code Sentinel
+
+AI-driven code quality sentinel — automated detection, fixing, and validation of technical debt.
